@@ -1,0 +1,6 @@
+{% assign r = include.r %}<div class="pills">
+{% if r.calories %}<span class="pill pill-cal">{{ r.calories }} kcal</span>{% endif %}
+{% if r.protein %}<span class="pill pill-prot">{{ r.protein }} g protein</span>{% endif %}
+{% if r.prep_time %}<span class="pill pill-time">Prep {{ r.prep_time }}</span>{% endif %}
+{% if r.cook_time %}<span class="pill pill-time">Cook {{ r.cook_time }}</span>{% endif %}
+</div>

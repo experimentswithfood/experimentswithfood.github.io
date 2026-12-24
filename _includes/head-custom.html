@@ -1,10 +1,31 @@
 <style>
-  .recipe-list { list-style: none; padding: 0; margin: 0; }
-  .recipe-box {
-    display: block; margin: 0 0 12px; padding: 12px 14px;
-    border: 1px solid #ddd; border-radius: 6px; text-decoration: none;
+  :root {
+    --accent: #1d4ed8;       /* blue */
+    --accent-dark: #1e3a8a;
+    --accent-soft: #eef3ff;
   }
-  .recipe-box:hover { border-color: #888; }
-  .recipe-box strong { display: block; margin-bottom: 4px; }
-  .recipe-box span { display: inline-block; margin-right: 12px; color: #666; font-size: 0.9em; }
+  body { background: var(--accent-soft); border-top: 6px solid var(--accent); }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-dark); }
+  header h1, header h1 a { color: var(--accent-dark); }
+  section h1, section h2 { color: var(--accent-dark); }
+
+  .recipe-list { list-style: none; padding: 0; margin: 0; }
+  .recipe-list li { margin: 0 0 16px; }
+  .recipe-box {
+    display: block; overflow: hidden; background: #fff; text-decoration: none; color: #222;
+    border: 1px solid #d6e0fb; border-left: 6px solid var(--accent); border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(29, 78, 216, 0.08);
+  }
+  .recipe-box:hover { box-shadow: 0 4px 12px rgba(29, 78, 216, 0.2); color: #222; }
+  .recipe-img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+  .recipe-body { padding: 12px 14px; }
+  .recipe-body strong { display: block; margin-bottom: 8px; font-size: 1.05em; }
+  .recipe-hero { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; margin: 0 0 12px; }
+
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+  .pill { padding: 2px 10px; border-radius: 999px; font-size: 0.85em; font-weight: 600; }
+  .pill-cal  { background: #fef3c7; color: #92400e; }  /* yellow */
+  .pill-prot { background: #fce7f3; color: #9d174d; }  /* pink */
+  .pill-time { background: #f3e8ff; color: #6b21a8; }  /* purple */
 </style>

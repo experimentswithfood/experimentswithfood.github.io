@@ -3,6 +3,7 @@ title: Pointed Pepper and Potato Stir-fry with Peanuts
 tags: [stir-fry, peanuts, potato]
 servings: 1
 date: 2026-12-24
+image: /assets/images/recipes/pointed-pepper-potato-peanut-stir-fry.jpg
 cook_time: 10-15 min
 calories: 530 # estimate, see Notes
 protein: 15 # grams, estimate, see Notes
