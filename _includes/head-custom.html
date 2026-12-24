@@ -18,8 +18,9 @@
     box-shadow: 0 1px 3px rgba(29, 78, 216, 0.08);
   }
   .recipe-box:hover { box-shadow: 0 4px 12px rgba(29, 78, 216, 0.2); color: #222; }
-  .recipe-img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-  .recipe-body { padding: 12px 14px; }
+  .recipe-box { display: flex; align-items: stretch; }
+  .recipe-img { flex: 0 0 120px; width: 120px; object-fit: cover; }
+  .recipe-body { flex: 1; min-width: 0; padding: 12px 14px; }
   .recipe-body strong { display: block; margin-bottom: 8px; font-size: 1.05em; }
   .recipe-hero { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; margin: 0 0 12px; }
 
