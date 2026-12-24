@@ -14,8 +14,8 @@ Recipes are flat Markdown files in `recipes/`, one per dish, with categories as 
 3. **Name it.** If there's no title, suggest a plain descriptive one. File name is the title in lowercase with hyphens: `recipes/pointed-pepper-potato-peanut-stir-fry.md`.
 4. **Method: structure what they said, never invent.** Turn rough notes into numbered steps in their order. Don't add temperatures, times, doneness cues or steps they didn't give. If an ingredient (salt, lime, oil) has no stated place in the method, ask where it goes before finishing.
 5. **Front matter.**
-   - `title`, `tags` (lowercase, e.g. `[vegan, stir-fry]`; tags are the only categories), `servings` (number).
-   - `time`: only if given, and say what it covers (e.g. `10-15 min cooking, plus chopping`).
+   - `title`, `tags` (lowercase, e.g. `[stir-fry, peanuts]`; tags are the only categories), `servings` (number), `date` (today, `YYYY-MM-DD`; the home page lists recipes newest first and skips any recipe without a date).
+   - `prep_time` (chopping and other prep) and `cook_time` (heat on) are separate fields. Include each only if given, never guess, and ask if the user gives one lump figure (e.g. "10-15 mins after chopping" is `cook_time` only, so ask for the prep time).
    - `calories` and `protein` as plain numbers (kcal and grams) for the whole recipe, if nutrition was asked for. The layout adds the "~" and units.
    - `source`: leave blank unless the recipe is someone else's.
 6. **Nutrition (only when asked, or the user gave quantities).**

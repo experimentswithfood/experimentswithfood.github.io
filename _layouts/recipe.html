@@ -5,7 +5,8 @@ layout: default
 
 <p>
   {% if page.servings %}Serves {{ page.servings }}{% endif %}
-  {% if page.time %} · {{ page.time }}{% endif %}
+  {% if page.prep_time %} · Prep {{ page.prep_time }}{% endif %}
+  {% if page.cook_time %} · Cook {{ page.cook_time }}{% endif %}
   {% if page.calories %} · ~{{ page.calories }} kcal{% endif %}
   {% if page.protein %} · ~{{ page.protein }} g protein{% endif %}
 </p>
