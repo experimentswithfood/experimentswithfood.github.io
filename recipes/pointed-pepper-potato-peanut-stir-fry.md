@@ -3,8 +3,8 @@ title: Pointed Pepper and Potato Stir-fry with Peanuts
 tags: [vegan, stir-fry, peanuts, potato]
 servings: 1
 time: 10-15 min cooking, plus chopping
-calories: 600 # estimate, see Notes
-protein: 18 # grams, estimate, see Notes
+calories: 530 # estimate, see Notes
+protein: 15 # grams, estimate, see Notes
 source:
 ---
 
@@ -42,7 +42,7 @@ source:
 
 Makes 1 meal.
 
-**Nutrition (rough estimate, whole dish):** about 600 kcal and 18 g protein. Quantities weren't measured, so this assumes:
+**Nutrition (rough estimate, whole dish):** about 530 kcal and 15 g protein. Quantities weren't measured, so this assumes:
 
 | Ingredient | Assumed amount | kcal | Protein (g) |
 |---|---|---|---|
@@ -51,9 +51,9 @@ Makes 1 meal.
 | Onion | 110 g | 44 | 1 |
 | Tomatoes | 160 g | 29 | 1 |
 | Green chillies | 45 g | 18 | 1 |
-| Peanuts | 30 g | 170 | 8 |
+| Peanuts | 2 tbsp (~18 g) | 102 | 5 |
 | Olive oil | 1 tbsp | 120 | 0 |
 | Seeds (mustard, fenugreek, fennel) | ~6 g | 26 | 1.5 |
 | Lime, coriander | ½ green lime, 10 g | 12 | 0.5 |
 
-The big swing factors are the oil and the peanuts. An extra tablespoon of oil adds about 120 kcal, and an extra 20 g of peanuts adds about 115 kcal and 5 g of protein. Weigh them next time to tighten the numbers.
+The oil is the biggest unmeasured item: an extra tablespoon adds about 120 kcal. The potato size (assumed 200 g) is the next biggest, at about 77 kcal per 100 g. Measure the oil and weigh the potato next time to tighten the numbers.
