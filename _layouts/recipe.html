@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+
+<p>
+  {% if page.servings %}Serves {{ page.servings }}{% endif %}
+  {% if page.time %} · {{ page.time }}{% endif %}
+  {% if page.calories %} · ~{{ page.calories }} kcal{% endif %}
+  {% if page.protein %} · ~{{ page.protein }} g protein{% endif %}
+</p>
+{% if page.tags %}<p><small>{{ page.tags | join: ", " }}</small></p>{% endif %}
+{% if page.source %}<p><small>Source: {{ page.source }}</small></p>{% endif %}
+
+{{ content }}
+
+<p><a href="{{ '/' | relative_url }}">&larr; All recipes</a></p>
